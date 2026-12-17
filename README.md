@@ -1,2 +1,2 @@
 # TANI-MAJU
-TANI MAJU merupakan proyek pengembangan website informasi kelompok tani yang bertujuan memperkenalkan kegiatan pertanian, menampilkan katalog hasil pertanian lokal, serta memberikan informasi kepada masyarakat mengenai produk dan potensi pertanian.
+TANI MAJU merupakan proyek pengembangan website informasi kelompok tani yang bertujuan memperkenalkan kegiatan pertanian, menampilkan hasil pertanian lokal, serta memberikan informasi kepada masyarakat mengenai produk dan potensi pertanian.
